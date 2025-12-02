@@ -1,0 +1,205 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Garífuna - Museos - Honduras Turismo</title>
+
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button active">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mg1.png' %}" alt="Museo Garífuna" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo Garífuna</h1>
+                <p class="hero-subtitle">Cultura Afrocaribeña de Honduras</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo Garífuna, ubicado en La Ceiba, está dedicado a preservar y promover la rica cultura del pueblo garífuna de Honduras. Este museo exhibe la historia, tradiciones, música, danza, gastronomía y artesanías de esta comunidad afrocaribeña que llegó a las costas hondureñas en 1797. Sus colecciones incluyen instrumentos musicales tradicionales, vestimentas ceremoniales, objetos rituales y documentos históricos que narran la diáspora garífuna desde San Vicente hasta Honduras.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Colecciones y Características</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🥁 Instrumentos musicales tradicionales garífunas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>👗 Vestimentas ceremoniales y de uso diario</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎭 Máscaras y objetos rituales del dugú</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🏺 Utensilios de cocina y herramientas tradicionales</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📜 Documentos históricos de la llegada a Honduras</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🌍 Patrimonio Cultural Inmaterial de la Humanidad UNESCO</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mg2.png' %}" alt="Garífuna 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mg3.png' %}" alt="Garífuna 2" class="gallery-image">  
+                            <img src="{% static 'imagenes/mg4.png' %}" alt="Garífuna 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mg5.png' %}" alt="Garífuna 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mg6.png' %}" alt="Instrumentos Musicales Garífunas">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mg7.png' %}" alt="Vestimenta Tradicional">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mg8.png' %}" alt="Objetos Rituales">   
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mg9.png' %}" alt="Exhibición Cultural">      
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Visita</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.7833° N, 86.7833° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">La Ceiba, Atlántida</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Centro de La Ceiba, cerca del malecón</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Martes a Domingo: 9:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Servicios y Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Presentaciones de música y danza garífuna</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Talleres de cocina tradicional garífuna</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Clases de idioma garífuna</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Festivales culturales garífunas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Venta de artesanías auténticas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias sobre historia garífuna</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Los garífunas llegaron a Honduras el 12 de abril de 1797</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Su cultura es Patrimonio Cultural Inmaterial de la UNESCO</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Conservan un idioma único mezcla de arawak, caribe y africano</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>La punta es su danza más famosa a nivel mundial</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,264 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personajes Importantes de Honduras</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f8f9fa;
+            font-family: 'Arial', sans-serif;
+        }
+        .header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 15px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .logo {
+            height: 50px;
+        }
+        .character-card {
+            margin-bottom: 30px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .character-card:hover {
+            transform: translateY(-5px);
+        }
+        .character-img {
+            height: 250px;             /* altura fija del cuadro */
+            width: 100%;               /* ocupar todo el ancho disponible */
+            object-fit: contain;       /* ajusta la imagen sin recortarla */
+            background-color: #f8f9fa; /* color de fondo para zonas vacías */
+            padding: 5px;               /* separa un poco la imagen del borde */
+        }
+        .card-body {
+            padding: 20px;
+        }
+        .card-title {
+            color: #0d6efd;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+        .card-text {
+            color: #555;
+        }
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 20px 0;
+            margin-top: 50px;
+        }
+        .back-to-top {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <div class="d-flex align-items-center">
+                        <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                            <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:80px; max-height:80px;">
+                        </a>
+                        <h1 class="ms-3">Personajes Importantes de Honduras</h1>
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <a href="{% url 'pagina_inicial:index' %}" class="btn btn-light fw-bold">Volver al inicio</a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <!-- Lempira -->
+        <div class="row character-card bg-white" id="lempira">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/lempira.png' %}" alt="Lempira" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">Lempira</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> Lempira (su nombre real se desconoce)</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> Aprox. 1499</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 1537</p>
+                    <p class="card-text"><strong>Importancia:</strong> Cacique lenca que lideró la resistencia indígena contra los conquistadores españoles. Es considerado un héroe nacional y símbolo de la resistencia hondureña.</p>
+                    <p class="card-text"><strong>Logros:</strong> Unió a varias tribus lencas para oponerse a la dominación española. Su valentía y liderazgo lo convirtió en leyenda.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Desconocido, pero hay monumentos en su honor en Gracias, Lempira y otros lugares de Honduras.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- José Cecilio del Valle -->
+        <div class="row character-card bg-white mt-4" id="jose-cecilio-del-valle">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/jcv.png' %}" alt="José Cecilio del Valle" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">José Cecilio del Valle</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> José Cecilio Díaz del Valle</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 22 de noviembre de 1780 en Choluteca</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 2 de marzo de 1834 en Guatemala</p>
+                    <p class="card-text"><strong>Importancia:</strong> Político, abogado, periodista y filósofo. Redactor del Acta de Independencia de Centroamérica.</p>
+                    <p class="card-text"><strong>Logros:</strong> Fue candidato a la presidencia de México, ministro de Relaciones Exteriores de México y presidente de la Asamblea Nacional Constituyente de las Provincias Unidas de Centroamérica.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Cementerio General de Guatemala</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Dionisio de Herrera -->
+        <div class="row character-card bg-white mt-4" id="dionisio-de-herrera">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/herrara.png' %}" alt="Dionisio de Herrera" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">Dionisio de Herrera</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> Dionisio de Herrera y Díaz del Valle</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 9 de octubre de 1781 en Choluteca</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 13 de junio de 1850 en San Vicente, El Salvador</p>
+                    <p class="card-text"><strong>Importancia:</strong> Primer Jefe de Estado de Honduras (1824-1827) y de Nicaragua (1830-1833).</p>
+                    <p class="card-text"><strong>Logros:</strong> Redactó la primera Constitución de Honduras en 1825. Promovió la educación y la organización del Estado.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Cementerio de Los Ilustres en San Salvador, El Salvador</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Francisco Morazán -->
+        <div class="row character-card bg-white mt-4" id="francisco-morazan">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/morazan.png' %}" alt="Francisco Morazán" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">Francisco Morazán</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> José Francisco Morazán Quezada</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 3 de octubre de 1792 en Tegucigalpa</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 15 de septiembre de 1842 en San José, Costa Rica</p>
+                    <p class="card-text"><strong>Importancia:</strong> Militar y político que luchó por la unión centroamericana. Presidente de la República Federal de Centro América.</p>
+                    <p class="card-text"><strong>Logros:</strong> Implementó reformas liberales, promovió la educación pública y la libertad de prensa. Es considerado el máximo paladín de la unidad centroamericana.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Cementerio General de San Salvador, El Salvador</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- José Trinidad Cabañas -->
+        <div class="row character-card bg-white mt-4" id="jose-trinidad-cabanas">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/trinidad.png' %}" alt="José Trinidad Cabañas" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">José Trinidad Cabañas</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> José Trinidad Cabañas Fiallos</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 9 de junio de 1805 en Tegucigalpa</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 8 de enero de 1871 en Comayagua</p>
+                    <p class="card-text"><strong>Importancia:</strong> Militar y político, presidente de Honduras (1852-1855). Discípulo y amigo de Francisco Morazán.</p>
+                    <p class="card-text"><strong>Logros:</strong> Conocido como "El Ciudadano sin Miedo y sin Tacha" por su honestidad. Promovió la educación y defendió los ideales unionistas.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Iglesia de La Merced en Comayagua</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- José Trinidad Reyes -->
+        <div class="row character-card bg-white mt-4" id="jose-trinidad-reyes">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/reyes.png' %}" alt="José Trinidad Reyes" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">José Trinidad Reyes</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> José Trinidad Reyes y Sevilla</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 11 de junio de 1797 en Tegucigalpa</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 20 de septiembre de 1855 en Tegucigalpa</p>
+                    <p class="card-text"><strong>Importancia:</strong> Sacerdote, educador y escritor. Fundador de la Universidad Nacional Autónoma de Honduras.</p>
+                    <p class="card-text"><strong>Logros:</strong> Creó la "Sociedad del Genio Emprendedor y del Buen Gusto", precursora de la UNAH. Escribió pastorelas y fomentó la cultura.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Catedral de Tegucigalpa</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Visitación Padilla -->
+        <div class="row character-card bg-white mt-4" id="visitacion-padilla">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/padilla.png' %}" alt="Visitación Padilla" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">Visitación Padilla</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> Visitación Padilla</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 2 de julio de 1882 en Talanga</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 12 de febrero de 1960 en Tegucigalpa</p>
+                    <p class="card-text"><strong>Importancia:</strong> Maestra, feminista y defensora de los derechos de la mujer en Honduras.</p>
+                    <p class="card-text"><strong>Logros:</strong> Fundó la Sociedad Cultural Femenina. Luchó por el sufragio femenino y la igualdad de derechos. Fue pionera del feminismo hondureño.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Cementerio General de Tegucigalpa</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Berta Cáceres -->
+        <div class="row character-card bg-white mt-4" id="berta-caceres">
+            <div class="col-md-4 p-0">
+                <img src="{% static 'imagenes/caceres.png' %}" alt="Berta Cáceres" class="img-fluid character-img w-100">
+            </div>
+            <div class="col-md-8">
+                <div class="card-body">
+                    <h2 class="card-title">Berta Cáceres</h2>
+                    <p class="card-text"><strong>Nombre completo:</strong> Berta Isabel Cáceres Flores</p>
+                    <p class="card-text"><strong>Nacimiento:</strong> 4 de marzo de 1971 en La Esperanza</p>
+                    <p class="card-text"><strong>Fallecimiento:</strong> 2 de marzo de 2016 en La Esperanza</p>
+                    <p class="card-text"><strong>Importancia:</strong> Activista ambiental y defensora de los derechos indígenas lencas.</p>
+                    <p class="card-text"><strong>Logros:</strong> Co-fundadora del COPINH. Ganó el Premio Goldman Ambiental en 2015 por su lucha contra la represa de Agua Zarca. Se convirtió en símbolo de la defensa ambiental.</p>
+                    <p class="card-text"><strong>Lugar de descanso:</strong> Cementerio de La Esperanza, Intibucá</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Personajes Importantes de Honduras</h3>
+                    <p>Un homenaje a quienes han contribuido a la historia y cultura de nuestro país.</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>&copy; 2025 Todos los derechos reservados</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón para volver arriba -->
+    <a href="#" class="btn btn-primary back-to-top">↑</a>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Mostrar/ocultar botón de volver arriba
+        window.addEventListener('scroll', function() {
+            var backToTop = document.querySelector('.back-to-top');
+            if (window.pageYOffset > 300) {
+                backToTop.style.display = 'block';
+            } else {
+                backToTop.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>

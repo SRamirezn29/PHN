@@ -1,0 +1,207 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de Copán - Museos - Honduras Turismo</title>
+
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button active">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mc1.png' %}" alt="Museo de Copán" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo de Copán</h1>
+                <p class="hero-subtitle">Tesoros de la Civilización Maya</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo de Copán, ubicado en el sitio arqueológico de Copán Ruinas, es uno de los museos más importantes de la cultura maya en el mundo. Inaugurado en 1996, alberga la colección más completa de esculturas, estelas y artefactos mayas encontrados en Copán. Sus exhibiciones incluyen réplicas exactas de los túneles bajo la Acrópolis y la famosa tumba del fundador de la dinastía, K'inich Yax K'uk' Mo'. El museo ofrece una experiencia inmersiva en la grandeza de la civilización maya clásica.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Colecciones y Características</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🗿 Esculturas originales de los gobernantes mayas de Copán</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📿 Réplica exacta de la tumba de K'inich Yax K'uk' Mo'</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🏛️ Recreación de los túneles Rosalila y Margarita</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📜 Jeroglíficos mayas y sistema de escritura</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎨 Pinturas murales y arte ceremonial maya</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🌟 Patrimonio Mundial de la UNESCO</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mc2.png' %}" alt="Copán 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mc3.png' %}" alt="Copán 2" class="gallery-image">
+                            <img src="{% static 'imagenes/mc4.png' %}" alt="Copán 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mc5.png' %}" alt="Copán 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mc6.png' %}" alt="Sala de Esculturas Mayas">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mc7.png' %}" alt="Réplica del Templo Rosalila">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mc8.png' %}" alt="Exhibición de Jeroglíficos">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mc9.png' %}" alt="Tumba de K'inich Yax K'uk' Mo'">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Visita</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">14.8389° N, 89.1425° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Copán Ruinas, Copán</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Dentro del Parque Arqueológico de Copán</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Todos los días: 8:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Servicios y Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visitas guiadas especializadas en cultura maya</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Talleres de escritura jeroglífica maya</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias sobre arqueología maya</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Exposiciones temporales temáticas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Tienda de artesanías mayas auténticas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Centro de investigación arqueológica</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Alberga la tumba real maya mejor conservada de Mesoamérica</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>El templo Rosalila está pintado completamente de rojo cinabrio</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Copán fue llamada "La Atenas del Mundo Maya"</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Sus jeroglíficos narran 400 años de historia dinástica</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

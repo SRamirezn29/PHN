@@ -1,0 +1,414 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honduras Turismo - Descubre el Corazón de Centroamérica</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="logo">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:60px; max-height:55px;">
+                    <span class="logo-text">Honduras</span>
+                    <small>Turismo</small>
+                </div>
+                
+                <ul class="nav-menu">
+                    <li><a href="{% url 'lugares_turisticos:roatan' %}" class="nav-link">Lugares Turísticos</a></li>
+                    <li><a href="{% url 'edificios:pnacional' %}" class="nav-link">Edificios</a></li>
+                    <li><a href="{% url 'museos:mariposa' %}" class="nav-link">Museos</a></li>
+
+                    <li><a href="{% url 'restaurantes:restauranteshn' %}" class="nav-link">Restaurantes</a></li>   
+                    <li><a href="{% url 'historia_curiosidades:historias' %}" class="nav-link">Historia</a></li>
+                    <li><a href="{% url 'personajes:personajes' %}" class="nav-link">Personajes</a></li>
+
+                </ul>
+
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section Modificada para fondo responsivo -->
+        <section class="hero">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img class="hero-bg-image" src="{% static 'imagenes/honduras.jpg' %}" alt="Honduras">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="hero-text">
+                        <h1 class="hero-title">
+                            Descubre <span class="highlight">Honduras</span>
+                            <br>El Corazón de Centroamérica
+                        </h1>
+                        <p class="hero-subtitle">
+                            Desde las cristalinas aguas del Caribe hasta las majestuosas ruinas mayas, 
+                            Honduras te espera con experiencias únicas e inolvidables.
+                        </p>
+                        <div class="hero-buttons">
+                            <a href="{% url 'lugares_turisticos:roatan' %}" class="btn btn-primary">
+                                🗺️ Explorar Destinos
+                            </a>
+                            <a href="{% url 'historia_curiosidades:historias' %}" class="btn btn-secondary">
+
+                                📚 Conocer Historia
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quick Navigation -->
+        <section class="quick-nav">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Explora Honduras</h2>
+                    <p class="section-subtitle">Descubre todo lo que nuestro país tiene para ofrecerte</p>
+                </div>
+                <div class="quick-nav-grid">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="quick-nav-item">
+                        <img src="{% static 'imagenes/lugares_turisticos.jpg' %}" alt="Lugares Turísticos">
+                        <h3>Lugares Turísticos</h3>
+                        <p>Playas, montañas y sitios arqueológicos</p>
+                    </a>
+                    
+                    <a href="{% url 'edificios:pnacional' %}" class="quick-nav-item">                      
+                        <img src="{% static 'imagenes/edifios_importantes.jpg' %}" alt="Edificios Importantes">
+                        <h3>Edificios Importantes</h3>
+                        <p>Arquitectura colonial e histórica</p>
+                    </a>
+                    
+                    <a href="{% url 'museos:mariposa' %}" class="quick-nav-item">
+
+                        <img src="{% static 'imagenes/museos.jpg' %}" alt="Museos"> 
+                        <h3>Museos</h3>
+                        <p>Arte, cultura e historia nacional</p>
+                    </a>
+                    
+                    <a href="{% url 'restaurantes:restauranteshn' %}" class="quick-nav-item">
+
+                        <img src="{% static 'imagenes/restaurantes.jpg' %}" alt="Restaurantes"> 
+                        <h3>Restaurantes</h3>
+                        <p>Gastronomía típica hondureña</p>
+                    </a>
+                    
+                    <a href="{% url 'historia_curiosidades:historias' %}" class="quick-nav-item">
+                        <img src="{% static 'imagenes/historia.jpg' %}" alt="Historia"> 
+                        <h3>Historia</h3>
+                        <p>Desde los mayas hasta hoy</p>
+                    </a>
+                    
+                    <a href="{% url 'personajes:personajes' %}" class="quick-nav-item">
+                        <img src="{% static 'imagenes/personajes.jpg' %}" alt="Personajes"> 
+                        <h3>Personajes</h3>
+                        <p>Figuras importantes del país</p>
+                    </a>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Destinations -->
+        <section class="featured-destinations">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Destinos Destacados</h2>
+                    <p class="section-subtitle">Los lugares más espectaculares que no puedes perderte</p>\
+                </div>
+                
+                <div class="destinations-grid">
+                    <div class="destination-card featured">
+                        <div class="card-image">
+                            <img src="{% static 'imagenes/roatan.jpg' %}" alt="Roatán">
+                            <div class="card-badge">Más Popular</div>
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Roatán</h3>
+                                <div class="rating">
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                </div>
+                            </div>
+                            <p>Paraíso caribeño con los arrecifes de coral más espectaculares del mundo. Ideal para buceo y snorkel.</p>
+                            <div class="card-features">
+                                <span class="feature">🏊 Buceo</span>
+                                <span class="feature">🐠 Snorkel</span>
+                                <span class="feature">🏖️ Playas</span>
+                            </div>
+                            <div class="card-location">
+                                📍 Islas de la Bahía
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="{% static 'imagenes/copan_ruinas.jpg' %}" alt="Copán">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Copán Ruinas</h3>
+                                <div class="rating">
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                </div>
+                            </div>
+                            <p>Sitio arqueológico maya Patrimonio de la Humanidad con esculturas y jeroglíficos únicos.</p>
+                            <div class="card-features">
+                                <span class="feature">🏛️ UNESCO</span>
+                                <span class="feature">📿 Maya</span>
+                            </div>
+                            <div class="card-location">
+                                📍 Copán
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="{% static 'imagenes/lago_yojoa.jpg' %}" alt="Lago de Yojoa">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Lago de Yojoa</h3>
+                                <div class="rating">
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">☆</span>
+                                </div>
+                            </div>
+                            <p>El lago natural más grande de Honduras, paraíso para observadores de aves y amantes de la naturaleza.</p>
+                            <div class="card-features">
+                                <span class="feature">🦅 Aves</span>
+                                <span class="feature">🌿 Naturaleza</span>
+                            </div>
+                            <div class="card-location">
+                                📍 Cortés, Comayagua
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="destination-card">
+                        <div class="card-image">
+                            <img src="{% static 'imagenes/pico_bonito.jpg' %}" alt="Pico Bonito">
+                        </div>
+                        <div class="card-content">
+                            <div class="card-header">
+                                <h3>Pico Bonito</h3>
+                                <div class="rating">
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">⭐</span>
+                                    <span class="star">☆</span>
+                                </div>
+                            </div>
+                            <p>Parque nacional con bosque nuboso, cascadas espectaculares y biodiversidad excepcional.</p>
+                            <div class="card-features">
+                                <span class="feature">🌳 Bosque</span>
+                                <span class="feature">💧 Cascadas</span>
+                            </div>
+                            <div class="card-location">
+                                📍 Atlántida
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Why Visit Honduras -->
+        <section class="why-visit">
+            <div class="container">
+                <div class="why-visit-content">
+                    <div class="why-visit-text">
+                        <h2>¿Por qué elegir Honduras?</h2>
+                        <p class="lead">Honduras combina historia milenaria, naturaleza exuberante y cultura vibrante en un solo destino. Desde las profundidades del mar Caribe hasta las alturas de sus montañas, cada rincón cuenta una historia única.</p>
+                        
+                        <div class="features-list">
+                            <div class="feature-item">
+                                <div class="feature-icon">🌊</div>
+                                <div class="feature-text">
+                                    <h4>Segundo arrecife más grande del mundo</h4>
+                                    <p>Perfecto para buceo y snorkel en aguas cristalinas</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🏛️</div>
+                                <div class="feature-text">
+                                  <h4>Patrimonio Maya UNESCO</h4>
+                                  <p>Copán, joya arqueológica de Mesoamérica</p>
+                                </div>
+                              </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">🌿</div>
+                                <div class="feature-text">
+                                    <h4>Biodiversidad excepcional</h4>
+                                    <p>Más de 700 especies de aves y ecosistemas únicos</p>
+                                </div>
+                            </div>
+                            
+                            <div class="feature-item">
+                                <div class="feature-icon">❤️</div>
+                                <div class="feature-text">
+                                    <h4>Hospitalidad genuina</h4>
+                                    <p>Gente cálida y tradiciones auténticas</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="why-visit-image">
+                        <img src="{% static 'imagenes/cult.jpg' %}" alt="Cultura hondureña">
+                        <div class="image-stats">
+                            <div class="stat">
+                                <span class="stat-number">9M+</span>
+                                <span class="stat-label">Habitantes</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">700+</span>
+                                <span class="stat-label">Especies de aves</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-number">20+</span>
+                                <span class="stat-label">Parques nacionales</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Call to Action -->
+        <section class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>¿Listo para tu aventura hondureña?</h2>
+                    <p>Descubre todos los secretos que Honduras tiene para ofrecerte</p>
+                    <div class="cta-buttons">
+                        <a href="{% url 'pagina_inicial:planificar_viaje' %}" class="btn btn-primary btn-large">
+                            🧭 Planificar Viaje
+                        </a>
+                        <a href="{% url 'pagina_inicial:diseñadores' %}" class="btn btn-outline btn-large">
+                            ℹ️ Diseñadores
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:60px; max-height:55px;">
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la belleza natural y cultural del corazón de Centroamérica. Tu aventura comienza aquí.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61579158744557" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/5/51/Facebook_f_logo_%282019%29.svg" alt="Facebook" width="24" height="24">
+                        </a>
+                        <a href="https://www.instagram.com/portaldeturismohn?igsh=MXhoczN1N3N5ZWR5dw==" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/e/e7/Instagram_logo_2016.svg" alt="Instagram" width="24" height="24">
+                        </a>
+                        <a href="https://x.com/turismoHN24292" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Logo_of_Twitter.svg" alt="Twitter" width="24" height="24">
+                        </a>
+                        <a href="https://www.snapchat.com/add/portaldeturismo?share_id=sYt8mTg-aAs&locale=es-US" target="_blank">
+                            <img src="data:image/jpeg;base64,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" alt="Snapchat" width="24" height="24">
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Destinos</h4>
+                    <ul>
+                        <li><a href="{% url 'lugares_turisticos:roatan' %}">Lugares Turisticos</a></li>
+                        <li><a href="{% url 'edificios:pnacional' %}">Edificios Importantes</a></li>
+                        <li><a href="{% url 'museos:mariposa' %}">Museos</a></li>
+                        <li><a href="{% url 'restaurantes:restauranteshn' %}">Restaurantes</a></li>
+                        
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Cultura</h4>
+                    <ul>
+                        <li><a href="{% url 'historia_curiosidades:historias' %}">Historia</a></li>
+                        <li><a href="{% url 'personajes:personajes' %}">Personajes Importantes</a></li>
+
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p>📧  info@hondurasturismo.com</p>
+                        <p>📞 +504 96016258</p>
+                        <p>📍 Tegucigalpa, Honduras</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados. DSRN</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        const hamburger = document.querySelector('.hamburger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        // Close menu when clicking on a link
+        document.querySelectorAll('.nav-link').forEach(n => n.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        }));
+
+        // Add scroll effect to navbar
+        window.addEventListener('scroll', () => {
+            const navbar = document.querySelector('.navbar');
+            if (window.scrollY > 100) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    </script>
+</body>
+</html>

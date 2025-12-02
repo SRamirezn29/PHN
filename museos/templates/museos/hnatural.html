@@ -1,0 +1,210 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de Historia Natural - Museos - Honduras Turismo</title>
+
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button active">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mn1.png' %}" alt="Museo de Historia Natural" class="hero-image">
+
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo de Historia Natural</h1>
+                <p class="hero-subtitle">Biodiversidad y Naturaleza de Honduras</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo de Historia Natural de Honduras, ubicado en Tegucigalpa, es la institución científica dedicada a la investigación, conservación y exhibición de la rica biodiversidad del país. Fundado en 1994, alberga especímenes de la flora y fauna hondureña, desde insectos microscópicos hasta grandes mamíferos. Sus colecciones incluyen más de 50,000 especímenes que representan la extraordinaria diversidad biológica de Honduras, uno de los países con mayor biodiversidad por kilómetro cuadrado en el mundo.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Colecciones y Características</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🦋 Colección de mariposas con más de 3,000 especies</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🐦 Especímenes de las 700+ especies de aves de Honduras</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🐍 Reptiles y anfibios de todos los ecosistemas del país</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🌿 Herbario con plantas medicinales y endémicas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🦴 Fósiles y restos paleontológicos</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🔬 Laboratorios de investigación científica</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mn2.png' %}" alt="Historia Natural 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mn3.png' %}" alt="Historia Natural 2" class="gallery-image">
+                            <img src="{% static 'imagenes/mn4.png' %}" alt="Historia Natural 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mn5.png' %}" alt="Historia Natural 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mn6.png' %}" alt="Colección de Mariposas">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mn7.png' %}" alt="Sala de Especímenes de Aves">
+
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mn8.png' %}" alt="Exhibición de Reptiles y Anfibios">
+
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mn9.png' %}" alt="Colección del Herbario">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Visita</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">14.0856° N, 87.2167° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Tegucigalpa, Francisco Morazán</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Ciudad Universitaria, UNAH</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Lunes a Viernes: 8:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Servicios y Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Talleres de educación ambiental</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias sobre conservación</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Investigación científica colaborativa</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Identificación de especies</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Programas para estudiantes universitarios</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Biblioteca científica especializada</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Honduras tiene más especies de aves que Estados Unidos y Canadá juntos</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>El museo descubre nuevas especies cada año</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Tiene especímenes de la mariposa más grande de Centroamérica</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Colabora con National Geographic en investigaciones</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,189 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Copán Ruinas - Lugares Turísticos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+       <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button ">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button active">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/copanl.png' %}" alt="Copán Ruinas - Patrimonio Maya" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Copán Ruinas - Patrimonio Maya</h1>
+                <p class="hero-subtitle">La Atenas del Mundo Maya</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            Copán es uno de los sitios arqueológicos mayas más importantes de Mesoamérica, declarado Patrimonio de la Humanidad por la UNESCO en 1980. Conocido como la 'Atenas del Mundo Maya' por sus extraordinarias esculturas y jeroglíficos, Copán representa el pináculo del arte y la ciencia maya.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🏛️ Patrimonio de la Humanidad UNESCO desde 1980</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>📜 Escalinata Jeroglífica más larga del mundo maya (1,250 glifos)</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🗿 Esculturas y estelas de extraordinaria calidad artística</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>⚱️ Museo de Esculturas con piezas originales</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🦜 Más de 300 especies de aves en los alrededores</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌳 Bosque tropical que protege las ruinas</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/c1.png' %}" alt="Copán 1" class="gallery-image">
+                            <img src="{% static 'imagenes/c2.png' %}" alt="Copán 2" class="gallery-image">
+                            <img src="{% static 'imagenes/c3.png' %}" alt="Copán 3" class="gallery-image">
+                            <img src="{% static 'imagenes/c4.png' %}" alt="Copán 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                <div class="content-block">
+                    <h2 class="section-heading">Video</h2>
+                    <div class="video-placeholder">
+                       <iframe width="100%" height="100%" src="https://www.youtube.com/embed/BFCGgHE6cN0?si=FJ_VDxGzB1gS01Ie"
+                        title="YouTube video player" 
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">14.8333° N, 89.1333° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Copán, Honduras (frontera con Guatemala)</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Por carretera desde San Pedro Sula (3 horas) o Guatemala</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Distancia:</span>
+                                <p class="info-value">225 km de San Pedro Sula</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Tour por las ruinas principales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visita al Museo de Esculturas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Observación de aves</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Caminatas en senderos naturales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visita a Los Sapos</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Tour nocturno con linternas</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>La Escalinata Jeroglífica contiene la inscripción maya más larga conocida</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Fue una de las ciudades-estado más importantes del período Clásico (250-900 d.C.)</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Los mayas de Copán desarrollaron un calendario más preciso que el gregoriano</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>El sitio fue abandonado misteriosamente alrededor del año 900 d.C.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

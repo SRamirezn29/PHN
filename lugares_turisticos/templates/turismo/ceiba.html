@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Ceiba - Lugares Turísticos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button ">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button active">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/laceibal.png' %}" alt="La Ceiba - Capital del Carnaval" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">La Ceiba - Capital del Carnaval</h1>
+                <p class="hero-subtitle">Puerta de entrada al Caribe hondureño</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            La Ceiba es la tercera ciudad más grande de Honduras y la capital del departamento de Atlántida. Conocida como la "Capital del Carnaval de Honduras", esta vibrante ciudad costera es famosa por su festival anual en mayo, considerado el más grande de Centroamérica. Ubicada en la costa caribeña, La Ceiba sirve como puerta de entrada a las Islas de la Bahía y es un importante centro de ecoturismo, ofreciendo acceso a parques nacionales, ríos para rafting y una rica cultura caribeña.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🎭 Carnaval más grande de Centroamérica en mayo</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🚢 Puerto principal para las Islas de la Bahía</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌊 Rafting en el río Cangrejal de clase mundial</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🏖️ Playas caribeñas y malecón renovado</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌳 Acceso a múltiples parques nacionales</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🎵 Rica cultura caribeña y garífuna</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/lc1.png' %}" alt="La Ceiba 1" class="gallery-image">
+                            <img src="{% static 'imagenes/lc2.png' %}" alt="La Ceiba 2" class="gallery-image">
+                            <img src="{% static 'imagenes/lc3.png' %}" alt="La Ceiba 3" class="gallery-image">
+                            <img src="{% static 'imagenes/lc4.png' %}" alt="La Ceiba 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                <div class="content-block">
+                    <h2 class="section-heading">Video</h2>
+                    <div class="video-placeholder">
+                       <iframe width="100%" height="100%"
+                        src="https://www.youtube.com/embed/m5gRl9McYlk"
+                        title="YouTube video player" 
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.7833° N, 86.7833° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Atlántida, Costa Caribeña</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Aeropuerto internacional, carretera desde Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Distancia:</span>
+                                <p class="info-value">200 km de Tegucigalpa</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Carnaval de La Ceiba en mayo</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Rafting en río Cangrejal</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Ferry a Islas de la Bahía</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visita al malecón y playas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Ecoturismo en parques nacionales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Cultura garífuna y caribeña</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Su carnaval atrae más de 500,000 visitantes cada año</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Es el principal puerto de salida hacia las Islas de la Bahía</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>El río Cangrejal ofrece rafting de clase III y IV</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Su nombre proviene del árbol de ceiba, sagrado para los mayas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

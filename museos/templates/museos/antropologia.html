@@ -1,0 +1,205 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de Antropología - Museos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </div>
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button active">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mt1.png' %}" alt="Museo de Antropología" class="hero-image">
+
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo de Antropología</h1>
+                <p class="hero-subtitle">Explorando las culturas ancestrales de Honduras</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo de Antropología de Honduras es una institución dedicada al estudio y preservación de las culturas precolombinas que habitaron el territorio hondureño. Ubicado en Tegucigalpa, este museo alberga una impresionante colección de artefactos arqueológicos que narran la historia de las civilizaciones maya, lenca, tolupán y otras etnias que forjaron la identidad cultural del país. Sus exhibiciones ofrecen una ventana única al pasado ancestral de Honduras.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🏺 Colección de cerámica precolombina</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🗿 Esculturas y estelas mayas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>💎 Objetos de jade y obsidiana</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎭 Máscaras ceremoniales ancestrales</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📜 Códices y escritura jeroglífica</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🔬 Laboratorio de investigación arqueológica</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mt2.png' %}" alt="Antropología 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mt3.png' %}" alt="Antropología 2" class="gallery-image">
+                            <img src="{% static 'imagenes/mt4.png' %}" alt="Antropología 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mt9.png' %}" alt="Antropología 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mt6.png' %}" alt="Colección de Cerámica Maya">
+
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mt7.png' %}" alt="Artefactos de Jade y Obsidiana">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mt8.png' %}" alt="Máscaras Ceremoniales">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mt5.png' %}" alt="Estelas y Esculturas Mayas">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Dirección:</span>
+                                <p class="info-value">Barrio Buenos Aires, Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Lun-Vie: 8:00 AM - 4:00 PM</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Entrada:</span>
+                                <p class="info-value">L. 40 adultos, L. 20 estudiantes</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Teléfono:</span>
+                                <p class="info-value">+504 2232-9470</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades Disponibles</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Tours arqueológicos guiados</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Talleres de cerámica ancestral</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias sobre culturas precolombinas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Investigación arqueológica</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Exposiciones temporales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Programas educativos escolares</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Alberga piezas de más de 3,000 años de antigüedad</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Tiene la colección de jade maya más grande de Honduras</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Sus investigadores han descubierto nuevos sitios arqueológicos</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Colabora con universidades internacionales en investigación</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

@@ -1,0 +1,191 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fortaleza Santa Barbara - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/fb1.png' %}" alt="Fortaleza Santa Bárbara" class="hero-bg-image">
+
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="../index.html">Inicio</a> > 
+                        <a href="index.html">Edificios</a> > 
+                        <span>Fortaleza Santa Bárbara</span>
+                    </div>
+                    <h1 class="hero-title">Fortaleza Santa Bárbara</h1>
+                    <p class="hero-subtitle">Fortificación Colonial Histórica</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>La Fortaleza Santa Bárbara es una fortificación colonial construida en el siglo XVIII para defender la región minera de Santa Bárbara. Esta imponente estructura de piedra representa la arquitectura militar española en Honduras y ofrece una vista panorámica de la ciudad y sus alrededores montañosos.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏰</span>
+                                    <span>Fortificación colonial del siglo XVIII</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">⚔️</span>
+                                    <span>Arquitectura militar española</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏔️</span>
+                                    <span>Vista panorámica de Santa Bárbara</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🗿</span>
+                                    <span>Construcción en piedra tallada</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🛡️</span>
+                                    <span>Sistema defensivo colonial</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Monumento histórico nacional</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/fb2.png' %}" alt="Murallas de la fortaleza">
+                                <img src="{% static 'imagenes/fb3.png' %}" alt="Vista panorámica">
+                                <img src="{% static 'imagenes/fb4.png' %}" alt="Cañones históricos">
+                                <img src="{% static 'imagenes/fb5.png' %}" alt="Arquitectura militar">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.9167° N, 88.2333° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Santa Bárbara, Honduras</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>Carretera desde Tegucigalpa, 3 horas aproximadamente</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>Martes a Domingo 8:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Tours históricos</li>
+                                <li>Fotografía panorámica</li>
+                                <li>Exploración arqueológica</li>
+                                <li>Caminatas históricas</li>
+                                <li>Eventos culturales</li>
+                                <li>Educación histórica</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Fue construida para proteger las minas de plata de la región</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Sus muros tienen más de 2 metros de espesor</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Resistió varios ataques piratas en el siglo XVIII</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Ofrece una vista de 360 grados de la región</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../lugares-turisticos.html">Lugares Turísticos</a></li>
+                        <li><a href="../museos.html">Museos</a></li>
+                        <li><a href="../historia.html">Historia</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

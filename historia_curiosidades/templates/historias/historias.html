@@ -1,0 +1,274 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leyendas de Honduras</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            background-color: #f5f5f5;
+            font-family: 'Arial', sans-serif;
+        }
+        .header {
+            background-color: #0d6efd;
+            color: white;
+            padding: 20px 0;
+            margin-bottom: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .logo {
+            height: 60px;
+            margin-right: 15px;
+        }
+
+        .btn-volver {
+            background-color: white;
+            color: #0d6efd;
+            padding: 8px 15px;
+            border-radius: 5px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .btn-volver:hover {
+            background-color: #e9ecef;
+            color: #084298;
+        }
+
+        .legend-container {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .legend-card {
+            background-color: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: all 0.5s ease;
+            cursor: pointer;
+            height: 300px;
+            position: relative;
+        }
+        .legend-card.active {
+            height: auto;
+            grid-column: span 2;
+        }
+        .legend-image {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            transition: all 0.5s ease;
+        }
+        .legend-card.active .legend-image {
+            height: 400px;
+        }
+        .legend-title {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: white;
+            padding: 20px;
+            margin: 0;
+            font-weight: bold;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+        }
+        .legend-content {
+            padding: 0 20px;
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease, padding 0.5s ease;
+        }
+        .legend-card.active .legend-content {
+            max-height: 1000px;
+            padding: 20px;
+        }
+        .footer {
+            background-color: #343a40;
+            color: white;
+            padding: 30px 0;
+            margin-top: 50px;
+        }
+        @media (max-width: 768px) {
+            .legend-container {
+                grid-template-columns: 1fr;
+            }
+            .legend-card.active {
+                grid-column: span 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Encabezado -->
+    <header class="header">
+        <div class="container">
+            <div class="d-flex align-items-center justify-content-between">
+                <div class="d-flex align-items-center">
+                    <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                        <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:60px; max-height:60px;">
+                    </a>
+                    <h1 style="margin-left: 15px;">Leyendas y Historias de Honduras</h1>
+                </div>
+                <!-- Botón volver -->
+                <a href="{% url 'pagina_inicial:index' %}" class="btn-volver">Volver al inicio</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="container">
+        <div class="legend-container" id="legends-grid">
+            <!-- La Siguanaba -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/lasiguanabana.png' %}" alt="La Siguanaba" class="legend-image"> 
+                <h2 class="legend-title">La Siguanaba</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda precolombina con influencia española</p>
+                    <p><strong>Descripción:</strong> La Siguanaba es un espectro femenino que se aparece a los hombres mujeriegos y borrachos. Durante el día es una hermosa mujer de cabello largo, pero al acercarse se transforma en un ser horrendo con cara de caballo o cráneo descarnado.</p>
+                    <p><strong>Comportamiento:</strong> Atrae a los hombres hacia ríos o precipicios donde mueren ahogados o por la caída. Se dice que persigue especialmente a los hombres infieles y borrachos.</p>
+                    <p><strong>Protección:</strong> Según la tradición, para protegerse hay que morder una cruz o un objeto de metal, o pronunciar el nombre de Dios.</p>
+                    <p><strong>Variantes regionales:</strong> En algunos lugares se le conoce como "La Sihuanaba" o "La Cigua".</p>
+                </div>
+            </div>
+
+            <!-- El Sisimite -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/sisimite.png' %}" alt="El Sisimite" class="legend-image">
+                <h2 class="legend-title">El Sisimite</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Criatura mitológica de las culturas mayas</p>
+                    <p><strong>Descripción:</strong> El Sisimite es un ser parecido al Bigfoot o Yeti, de gran tamaño (2-3 metros), cubierto de pelo oscuro, con pies al revés (talones hacia adelante) y sin cuello.</p>
+                    <p><strong>Hábitat:</strong> Vive en las montañas más remotas y bosques espesos de Honduras, especialmente en la Mosquitia.</p>
+                    <p><strong>Comportamiento:</strong> Se dice que secuestra mujeres y niños. Emite fuertes gritos que aterrorizan a quienes los escuchan. Deja huellas grandes con los dedos hacia atrás.</p>
+                    <p><strong>Curiosidad:</strong> Algunos lo relacionan con avistamientos de primates no identificados en las selvas hondureñas.</p>
+                </div>
+            </div>
+
+            <!-- El Comelenguas -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/comelenguas.png' %}" alt="El Comelenguas" class="legend-image">
+
+                <h2 class="legend-title">El Comelenguas</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda rural hondureña</p>
+                    <p><strong>Descripción:</strong> Ser demoníaco que ataca a los borrachos que duermen en la calle. Se le describe como una sombra oscura con ojos rojos brillantes.</p>
+                    <p><strong>Comportamiento:</strong> Como su nombre indica, le come la lengua a sus víctimas mientras duermen. Se dice que deja a las personas mudas de por vida.</p>
+                    <p><strong>Protección:</strong> La mejor protección es no emborracharse y dormir en lugares seguros. Algunos llevan amuletos o rezan antes de dormir.</p>
+                    <p><strong>Significado cultural:</strong> Esta leyenda sirve como advertencia contra los excesos del alcohol.</p>
+                </div>
+            </div>
+
+            <!-- La Mula Herrada -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/mulaherrante.png' %}" alt="La Mula Herrada" class="legend-image">
+                <h2 class="legend-title">La Mula Herrada</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda colonial con raíces españolas</p>
+                    <p><strong>Descripción:</strong> Fantasma de una mula con herraduras de oro que relincha fuertemente. En realidad es una mujer convertida en mula como castigo por sus pecados.</p>
+                    <p><strong>Comportamiento:</strong> Aparece en caminos solitarios a medianoche, persiguiendo a los trasnochadores. Se escucha el sonido de sus herraduras antes de verla.</p>
+                    <p><strong>Historia típica:</strong> Cuentan que era una mujer que tuvo relaciones con un sacerdote, y como castigo fue condenada a vagar como mula hasta que alguien le quite las herraduras.</p>
+                    <p><strong>Variantes:</strong> En algunos relatos, si logras quitarle una herradura, ésta se convierte en oro pero te trae mala suerte.</p>
+                </div>
+            </div>
+
+            <!-- La Lluvia de Peces de Yoro -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/lluviapeces.png' %}" alt="Lluvia de Peces" class="legend-image">
+                <h2 class="legend-title">La Lluvia de Peces de Yoro</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Fenómeno meteorológico único con explicación legendaria</p>
+                    <p><strong>Descripción:</strong> Ocurre entre mayo y julio, cuando después de fuertes tormentas caen cientos de peces vivos del cielo.</p>
+                    <p><strong>Leyenda:</strong> Se atribuye a un milagro del padre Manuel de Jesús Subirana en el siglo XIX, quien oró por comida para los pobres.</p>
+                    <p><strong>Explicación científica:</strong> Los vientos fuertes de tormentas pueden aspirar peces pequeños de ríos o lagunas y soltarlos lejos.</p>
+                    <p><strong>Celebración:</strong> Cada año se celebra el "Festival de la Lluvia de Peces" en Yoro, con eventos culturales y religiosos.</p>
+                </div>
+            </div>
+
+            <!-- Los Cíclopes de la Selva Mosquita -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/ciclope.png' %}" alt="Cíclopes Mosquita" class="legend-image">
+                <h2 class="legend-title">Los Cíclopes de la Selva Mosquita</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda de los pueblos indígenas de La Mosquitia</p>
+                    <p><strong>Descripción:</strong> Seres gigantes de un solo ojo que habitan en lo más profundo de la selva. Miden más de 3 metros de altura.</p>
+                    <p><strong>Comportamiento:</strong> Según la leyenda, son caníbales que capturan humanos para comerlos. Usan grandes garrotes como armas.</p>
+                    <p><strong>Relación con hallazgos:</strong> Algunos relacionan esta leyenda con los cráneos alargados encontrados en la zona, aunque científicamente son deformaciones rituales.</p>
+                    <p><strong>En la cultura actual:</strong> Forman parte de las advertencias que los ancianos dan a los jóvenes para que no se adentren solos en la selva.</p>
+                </div>
+            </div>
+
+            <!-- La Sucia -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/llorona.png' %}" alt="La Sucia" class="legend-image">
+                <h2 class="legend-title">La Sucia</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda campesina hondureña</p>
+                    <p><strong>Descripción:</strong> Espíritu femenino que se aparece en ríos y quebradas, con apariencia de mujer hermosa pero sucia y despeinada.</p>
+                    <p><strong>Comportamiento:</strong> Atrae a los hombres hacia el agua para ahogarlos. A los niños los asusta pero no los lastima.</p>
+                    <p><strong>Historia común:</strong> Se dice que era una mujer abandonada por su esposo que se suicidó en el río, y ahora busca venganza.</p>
+                    <p><strong>Diferencias con La Siguanaba:</strong> Mientras La Siguanaba castiga a los mujeriegos, La Sucia ataca a cualquier hombre que se acerque a su territorio.</p>
+                </div>
+            </div>
+
+            <!-- El Cristo de Santa Lucía -->
+            <div class="legend-card" onclick="toggleLegend(this)">
+                <img src="{% static 'imagenes/cristo.png' %}" alt="Cristo de Santa Lucía" class="legend-image">
+
+                <h2 class="legend-title">El Cristo de Santa Lucía</h2>
+                <div class="legend-content">
+                    <p><strong>Origen:</strong> Leyenda religiosa del pueblo de Santa Lucía, Francisco Morazán</p>
+                    <p><strong>Descripción:</strong> Se trata de un crucifijo milagroso en la iglesia del pueblo que según la tradición crece cada año.</p>
+                    <p><strong>Historia:</strong> Cuentan que el Cristo fue tallado por un escultor desconocido que desapareció misteriosamente. Los pobladores notaron que la imagen crecía y atribuyeron esto a un milagro.</p>
+                    <p><strong>Milagros atribuidos:</strong> Se le atribuyen curaciones y protecciones a los devotos. Muchos peregrinos visitan la iglesia cada año.</p>
+                    <p><strong>Explicación alternativa:</strong> Algunos sugieren que la madera se expande por la humedad, dando la impresión de crecimiento.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <h3>Leyendas de Honduras</h3>
+                    <p>Nuestras tradiciones y creencias populares</p>
+                </div>
+                <div class="col-md-6 text-end">
+                    <p>&copy; 2025 Todos los derechos reservados</p>
+                    <p>Patrimonio Cultural Inmaterial de Honduras</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        function toggleLegend(card) {
+            // Cerrar cualquier otra tarjeta abierta
+            document.querySelectorAll('.legend-card.active').forEach(activeCard => {
+                if (activeCard !== card) {
+                    activeCard.classList.remove('active');
+                }
+            });
+            
+            // Alternar la tarjeta clickeada
+            card.classList.toggle('active');
+            
+            // Desplazarse suavemente a la tarjeta si se está abriendo
+            if (card.classList.contains('active')) {
+                setTimeout(() => {
+                    card.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+                }, 100);
+            }
+        }
+    </script>
+</body>
+</html>

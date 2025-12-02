@@ -1,0 +1,205 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo Militar de Honduras - Museos - Honduras Turismo</title>
+
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                   <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button active">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mm1.png' %}" alt="Museo Militar de Honduras" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo Militar de Honduras</h1>
+                <p class="hero-subtitle">Historia Militar y Defensa Nacional</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo Militar de Honduras preserva y exhibe la rica historia de las Fuerzas Armadas hondureñas desde su fundación hasta la actualidad. Ubicado en Tegucigalpa, este museo alberga una extensa colección de uniformes, armas, vehículos militares, documentos históricos y objetos que narran la evolución de la defensa nacional. Sus exhibiciones cubren desde las guerras de independencia hasta las misiones de paz internacionales.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Colecciones y Características</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>⚔️ Armas históricas de diferentes épocas y conflictos</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎖️ Uniformes militares desde el siglo XIX</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🚁 Vehículos y aeronaves militares históricas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📜 Documentos y tratados militares importantes</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🏅 Condecoraciones y medallas de honor</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📸 Fotografías históricas de campañas militares</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mm2.png' %}" alt="Militar 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mm3.png' %}" alt="Militar 2" class="gallery-image">
+                            <img src="{% static 'imagenes/mm4.png' %}" alt="Militar 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mm5.png' %}" alt="Militar 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mm6.png' %}" alt="Colección de Armas Militares">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mm7.png' %}" alt="Uniformes Históricos">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mm8.png' %}" alt="Vehículos Militares">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mm9.png' %}" alt="Archivo de Documentos de Guerra">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Visita</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">14.0945° N, 87.2067° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Tegucigalpa, Francisco Morazán</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Instalaciones militares, requiere autorización</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Lunes a Viernes: 8:00 AM - 3:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Servicios y Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visitas guiadas por personal militar</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias sobre historia militar</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Exhibiciones de equipos militares</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Ceremonias militares especiales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Archivo histórico militar</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Programas educativos para estudiantes</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Conserva armas de la Guerra del Fútbol de 1969</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Tiene uniformes de generales históricos como Tiburcio Carías</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Exhibe equipos de las misiones de paz de la ONU</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Incluye documentos firmados por Francisco Morazán</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

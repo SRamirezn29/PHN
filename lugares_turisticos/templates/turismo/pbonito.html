@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pico Bonito - Lugares Turísticos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button ">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button active">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/ppicol.png' %}" alt="Pico Bonito - Parque Nacional" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Pico Bonito - Parque Nacional</h1>
+                <p class="hero-subtitle">Biodiversidad excepcional en el corazón de Honduras</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Parque Nacional Pico Bonito es una de las áreas protegidas más importantes de Honduras, ubicado en el departamento de Atlántida. Con 564 km² de extensión, este parque alberga una biodiversidad excepcional que incluye bosque nuboso, bosque tropical húmedo y una gran variedad de ecosistemas. Sus cascadas espectaculares, senderos naturales y vida silvestre lo convierten en un destino imperdible para los amantes del ecoturismo.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🌳 564 km² de bosque tropical y nuboso protegido</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>💧 Cascadas espectaculares como El Bejuco y Zacate</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🦋 Más de 300 especies de mariposas</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🐆 Hogar de jaguares, pumas y otros felinos</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🦜 Más de 400 especies de aves, incluyendo el quetzal</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌿 Ecosistemas únicos desde el nivel del mar hasta 2,435 metros</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/pp1.png' %}" alt="Pico Bonito 1" class="gallery-image">
+                            <img src="{% static 'imagenes/pp2.png' %}" alt="Pico Bonito 2" class="gallery-image">
+                            <img src="{% static 'imagenes/pp3.png' %}" alt="Pico Bonito 3" class="gallery-image">
+                            <img src="{% static 'imagenes/pp4.png' %}" alt="Pico Bonito 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                <div class="content-block">
+                    <h2 class="section-heading">Video</h2>
+                    <div class="video-placeholder">
+                       <iframe width="100%" height="100%"
+                        src="https://www.youtube.com/embed/xQRkAFHgfQM"
+                        title="YouTube video player" 
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.6333° N, 86.8500° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Atlántida, Honduras</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Desde La Ceiba por carretera hacia El Pino</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Distancia:</span>
+                                <p class="info-value">30 km de La Ceiba</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Senderismo y trekking</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Observación de vida silvestre</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visita a cascadas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Canopy y tirolesas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Rafting en río Cangrejal</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Fotografía de naturaleza</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Es uno de los parques con mayor biodiversidad por km² en Centroamérica</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Su pico más alto alcanza los 2,435 metros sobre el nivel del mar</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Protege las cuencas hidrográficas que abastecen de agua a La Ceiba</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Es hogar del jaguar, el felino más grande de América</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

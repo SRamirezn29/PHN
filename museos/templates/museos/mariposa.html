@@ -1,0 +1,179 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo de las Mariposas - Museos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button active">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                    
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mariposa1.png' %}" alt="Museo de las Mariposas" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo de las Mariposas</h1>
+                <p class="hero-subtitle">Un arcoíris de alas en La Ceiba</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo de las Mariposas, ubicado en la ciudad de La Ceiba, es un espacio único dedicado a la exhibición y conservación de mariposas de Honduras y del mundo. Con más de 1,500 especies cuidadosamente preservadas, este museo es un verdadero paraíso para los amantes de la naturaleza, la biología y el colorido mundo de estos fascinantes insectos.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Colecciones y Características</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🦋 Más de 1,500 especies de mariposas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🌍 Especies de Honduras y otros continentes</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📚 Información científica detallada</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎨 Exhibiciones temáticas sobre biodiversidad</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🌿 Jardín botánico con plantas hospederas</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📸 Zona para fotografía macro</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mariposa2.png' %}" alt="Mariposa Morpho Azul" class="gallery-image">
+                            <img src="{% static 'imagenes/mariposa3.png' %}" alt="Exhibición de mariposas" class="gallery-image">
+                            <img src="{% static 'imagenes/mariposa4.png' %}" alt="Mariposas tropicales" class="gallery-image">
+                            <img src="{% static 'imagenes/mariposa5.png' %}" alt="Jardín botánico del museo" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mariposa6.png' %}" alt="Mariposa Morpho Azul">
+
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mariposa7.png' %}" alt="Mariposa Monarca">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mariposa8.png' %}" alt="Mariposas Tropicales">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mariposa9.png' %}" alt="Jardín botánico">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Visita</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.7597° N, 86.7878° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">La Ceiba, Atlántida</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Zona céntrica de La Ceiba, cerca del malecón</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Lunes a Sábado: 9:00 AM - 5:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Servicios y Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item"><span class="activity-dot"></span>Visitas guiadas educativas</li>
+                            <li class="activity-item"><span class="activity-dot"></span>Charlas sobre conservación</li>
+                            <li class="activity-item"><span class="activity-dot"></span>Fotografía profesional</li>
+                            <li class="activity-item"><span class="activity-dot"></span>Exposiciones temporales</li>
+                            <li class="activity-item"><span class="activity-dot"></span>Venta de recuerdos y souvenirs</li>
+                            <li class="activity-item"><span class="activity-dot"></span>Talleres de biología para niños</li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item"><p>Alberga la mariposa más grande de Honduras</p></div>
+                            <div class="curiosity-item"><p>Cuenta con una colección de mariposas fosilizadas</p></div>
+                            <div class="curiosity-item"><p>Recibe especies vivas en su jardín durante todo el año</p></div>
+                            <div class="curiosity-item"><p>El museo es administrado por biólogos locales</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

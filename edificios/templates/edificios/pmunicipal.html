@@ -1,0 +1,187 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palacio Nacional - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/palacion.png' %}" alt="Palacio Municipal" class="hero-bg-image">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="{% url 'pagina_inicial:index' %}">Inicio</a> > 
+                        <a href="{% url 'edificios:edificios' %}">Edificios</a> > 
+                        <span>Palacio Municipal</span>
+                    </div>
+                    <h1 class="hero-title">Palacio Municipal</h1>
+                    <p class="hero-subtitle">Sede del Gobierno Local</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>El Palacio Municipal de Tegucigalpa es la sede del gobierno local de la capital hondureña. Este edificio de arquitectura neoclásica, construido a principios del siglo XX, alberga las oficinas municipales y es el centro administrativo de la ciudad, representando la autonomía municipal y la gestión urbana de Tegucigalpa.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Sede del gobierno municipal</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏗️</span>
+                                    <span>Arquitectura neoclásica del siglo XX</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏢</span>
+                                    <span>Centro administrativo de Tegucigalpa</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">⚖️</span>
+                                    <span>Sede del concejo municipal</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Salón de sesiones histórico</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📋</span>
+                                    <span>Centro de servicios ciudadanos</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/pnh1.png' %}" alt="Fachada del Palacio Municipal">
+                                <img src="{% static 'imagenes/pnh2.png' %}" alt="Salón del concejo">
+                                <img src="{% static 'imagenes/pnh3.png' %}" alt="Detalles arquitectónicos">
+                                <img src="{% static 'imagenes/pnh4.png' %}" alt="Plaza municipal">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.0723° N, 87.1921° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Centro de Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>Transporte público y privado disponible</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>Lunes a Viernes 8:00 AM - 4:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Trámites municipales</li>
+                                <li>Sesiones del concejo</li>
+                                <li>Eventos cívicos</li>
+                                <li>Audiencias públicas</li>
+                                <li>Ceremonias oficiales</li>
+                                <li>Servicios ciudadanos</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Alberga el archivo histórico municipal más antiguo</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Su reloj municipal marca la hora oficial de la ciudad</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Fue renovado completamente en los años 80</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Su salón de sesiones conserva mobiliario original</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <a href="{% url 'pagina_inicial:index' %}"
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

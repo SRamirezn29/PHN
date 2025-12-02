@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cayos Cochinos - Lugares Turísticos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button ">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button active">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/ccochinosl.png' %}" alt="Cayos Cochinos - Reserva Marina" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Cayos Cochinos - Reserva Marina</h1>
+                <p class="hero-subtitle">Paraíso protegido con arrecifes prístinos</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            Los Cayos Cochinos son un archipiélago de 14 pequeñas islas y cayos ubicados a 30 km de la costa caribeña de Honduras. Declarados Monumento Natural Marino en 1993, estos cayos forman parte de la Barrera de Coral Mesoamericana y constituyen una de las áreas marinas más prístinas del Caribe. Con aguas cristalinas, arrecifes de coral intactos y una biodiversidad marina excepcional, representan un verdadero paraíso para el buceo y snorkel.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🏝️ 14 islas y cayos vírgenes protegidos como Monumento Natural</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🐠 Arrecifes de coral prístinos con 95% de cobertura coralina</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🦎 Hogar de la iguana rosada, especie endémica</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌊 Aguas cristalinas con visibilidad de hasta 30 metros</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🏛️ Comunidades garífunas tradicionales en Chachahuate</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🔬 Estación de investigación marina de clase mundial</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/cc1.png' %}" alt="Cayos Cochinos 1" class="gallery-image">
+                            <img src="{% static 'imagenes/cc2.png' %}" alt="Cayos Cochinos 2" class="gallery-image">
+                            <img src="{% static 'imagenes/cc3.png' %}" alt="Cayos Cochinos 3" class="gallery-image">
+                            <img src="{% static 'imagenes/cc4.png' %}" alt="Cayos Cochinos 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                <div class="content-block">
+                    <h2 class="section-heading">Video</h2>
+                    <div class="video-placeholder">
+                       <iframe width="100%" height="100%"
+                        src="https://www.youtube.com/embed/yIXKA-Bb4v4"
+                        title="YouTube video player" 
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.9667° N, 86.4833° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Islas de la Bahía, Honduras</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Lancha desde Sambo Creek o Nueva Armenia</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Distancia:</span>
+                                <p class="info-value">30 km de la costa de La Ceiba</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Buceo en arrecifes prístinos</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Snorkel en aguas cristalinas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Observación de iguanas rosadas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Visita a comunidades garífunas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Investigación marina</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Fotografía submarina</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Hogar de la iguana rosada, una especie endémica que solo existe aquí</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Tiene la cobertura coralina más alta del Caribe occidental (95%)</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>La estación de investigación es administrada por la Fundación Hondureña</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Solo se permite un número limitado de visitantes para proteger el ecosistema</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

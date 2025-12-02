@@ -1,0 +1,191 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iglesia La Merced - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/im1.png' %}" alt="Iglesia La Merced" class="hero-bg-image">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="../index.html">Inicio</a> > 
+                        <a href="index.html">Edificios</a> > 
+                        <span>Iglesia La Merced</span>
+                    </div>
+                    <h1 class="hero-title">Iglesia La Merced</h1>
+                    <p class="hero-subtitle">Templo Colonial Histórico</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>La Iglesia La Merced es uno de los templos coloniales más antiguos y mejor conservados de Tegucigalpa. Construida en el siglo XVI por la orden mercedaria, esta iglesia de estilo barroco colonial alberga importantes obras de arte religioso y ha sido testigo de eventos históricos significativos de la capital hondureña.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">⛪</span>
+                                    <span>Templo colonial del siglo XVI</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎨</span>
+                                    <span>Estilo barroco colonial</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🖼️</span>
+                                    <span>Importantes obras de arte religioso</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📿</span>
+                                    <span>Orden mercedaria fundadora</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Fachada de piedra colonial</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🌟</span>
+                                    <span>Patrimonio histórico nacional</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/im2.png' %}" alt="Interior de la iglesia">
+                                <img src="{% static 'imagenes/im3.png' %}" alt="Altar principal">
+                                <img src="{% static 'imagenes/im4.png' %}" alt="Arte colonial">
+                                <img src="{% static 'imagenes/im5.png' %}" alt="Fachada colonial">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.0723° N, 87.1921° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Centro Histórico, Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>Fácil acceso peatonal desde el centro</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>Lunes a Domingo 6:00 AM - 7:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Misas diarias</li>
+                                <li>Tours históricos</li>
+                                <li>Eventos religiosos</li>
+                                <li>Conciertos de música sacra</li>
+                                <li>Visitas educativas</li>
+                                <li>Celebraciones especiales</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Es una de las iglesias más antiguas de Tegucigalpa</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Conserva retablos originales del siglo XVII</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Fue refugio durante las guerras civiles</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Su campana original aún funciona</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>🏛️ Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../lugares-turisticos.html">Lugares Turísticos</a></li>
+                        <li><a href="../museos.html">Museos</a></li>
+                        <li><a href="../historia.html">Historia</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

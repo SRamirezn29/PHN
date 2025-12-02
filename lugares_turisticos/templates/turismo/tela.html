@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tela - Turismo - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button ">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button active">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/telal.png' %}" alt="Tela - Cultura Garífuna y Playas" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Tela - Cultura Garífuna y Playas</h1>
+                <p class="hero-subtitle">Patrimonio cultural y belleza natural del Caribe</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            Tela es una histórica ciudad costera ubicada en el departamento de Atlántida, famosa por sus playas vírgenes de arena dorada y su rica herencia cultural garífuna. Fundada en 1524, esta ciudad combina historia colonial, cultura afrocaribeña y belleza natural excepcional. Sus extensas playas, parques nacionales cercanos y comunidades garífunas auténticas la convierten en un destino único para experimentar la verdadera esencia del Caribe hondureño.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🏖️ Playas vírgenes de arena dorada y aguas cálidas</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🎵 Rica cultura garífuna con música y danza tradicional</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌴 Parques nacionales Jeannette Kawas y Punta Izopo</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🏛️ Historia colonial desde 1524</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🐢 Anidación de tortugas marinas</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌊 Lagunas costeras y manglares protegidos</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/t1.png' %}" alt="Tela 1" class="gallery-image">
+                            <img src="{% static 'imagenes/t2.png' %}" alt="Tela 2" class="gallery-image">
+                            <img src="{% static 'imagenes/t3.png' %}" alt="Tela 3" class="gallery-image">
+                            <img src="{% static 'imagenes/t4.png' %}" alt="Tela 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                <div class="content-block">
+                    <h2 class="section-heading">Video</h2>
+                    <div class="video-placeholder">
+                       <iframe width="100%" height="100%"
+                        src="https://www.youtube.com/embed/fguB0NfzTv4"
+                        title="YouTube video player" 
+                        frameborder="0"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                        referrerpolicy="strict-origin-when-cross-origin"
+                        allowfullscreen></iframe>
+                    </div>
+                </div>
+            </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Coordenadas:</span>
+                                <p class="info-value">15.7833° N, 87.4500° W</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Región:</span>
+                                <p class="info-value">Atlántida, Costa Caribeña</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Acceso:</span>
+                                <p class="info-value">Carretera desde San Pedro Sula o La Ceiba</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Distancia:</span>
+                                <p class="info-value">90 km de San Pedro Sula</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Experiencias culturales garífunas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Relajación en playas vírgenes</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Tours en manglares y lagunas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Observación de tortugas marinas</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Senderismo en parques nacionales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Gastronomía caribeña auténtica</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>Es una de las ciudades más antiguas de Honduras, fundada en 1524</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>La cultura garífuna fue declarada Patrimonio de la Humanidad por UNESCO</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Sus playas son sitios importantes de anidación de tortugas carey</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Los manglares de Tela protegen la costa de huracanes y erosión</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

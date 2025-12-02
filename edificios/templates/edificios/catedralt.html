@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catedral de Tegucigalpa - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/ctt1.png' %}" alt="Catedral de Tegucigalpa" class="hero-bg-image">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="../index.html">Inicio</a> > 
+                        <a href="index.html">Edificios</a> > 
+                        <span>Catedral de Tegucigalpa</span>
+                    </div>
+                    <h1 class="hero-title">Catedral de San Miguel Arcángel</h1>
+                    <p class="hero-subtitle">Catedral Metropolitana de Tegucigalpa</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>La Catedral de San Miguel Arcángel es el principal templo católico de Honduras y sede de la Arquidiócesis de Tegucigalpa. Construida entre 1765 y 1782 en estilo barroco colonial, esta magnífica catedral ha sido testigo de los momentos más importantes de la historia hondureña. Su arquitectura colonial y su rica historia la convierten en uno de los edificios religiosos más importantes de Centroamérica.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">⛪</span>
+                                    <span>Construida entre 1765-1782 en estilo barroco colonial</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">👑</span>
+                                    <span>Sede de la Arquidiócesis de Tegucigalpa</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎨</span>
+                                    <span>Retablos barrocos dorados originales</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🔔</span>
+                                    <span>Torres campanario con campanas históricas</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Fachada de piedra tallada a mano</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">📿</span>
+                                    <span>Alberga importantes reliquias religiosas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/ctt2.png' %}" alt="Interior y altar">
+                                <img src="{% static 'imagenes/ctt3.png' %}" alt="Detalles barrocos">
+                                <img src="{% static 'imagenes/ctt4.png' %}" alt="Torre campanario">
+                                <img src="{% static 'imagenes/ctt5.png' %}" alt="Plaza Morazán">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.0723° N, 87.1921° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Plaza Morazán, Centro Histórico de Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>Frente al Palacio Nacional, fácil acceso peatonal</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>Misas diarias: 6:00 AM, 12:00 PM, 6:00 PM</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Misas y ceremonias religiosas</li>
+                                <li>Visitas turísticas guiadas</li>
+                                <li>Conciertos de música sacra</li>
+                                <li>Bodas y bautizos</li>
+                                <li>Procesiones religiosas</li>
+                                <li>Tours de arte colonial</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Sobrevivió a varios terremotos gracias a su sólida construcción</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Sus campanas fueron traídas desde España en el siglo XVIII</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Aquí se celebró el primer Te Deum de la independencia</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Tiene catacumbas subterráneas con restos de obispos</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../lugares-turisticos.html">Lugares Turísticos</a></li>
+                        <li><a href="../museos.html">Museos</a></li>
+                        <li><a href="../historia.html">Historia</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

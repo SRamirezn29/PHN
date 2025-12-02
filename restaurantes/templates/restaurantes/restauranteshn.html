@@ -1,0 +1,508 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurantes Populares de Honduras</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Georgia', serif;
+        background: linear-gradient(135deg, #8B4513 0%, #D2691E 50%, #F4A460 100%);
+        min-height: 100vh;
+        color: #2F1B14;
+    }
+
+    /* Header */
+    .header {
+        background: rgba(139, 69, 19, 0.95);
+        padding: 1rem 2rem;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        backdrop-filter: blur(10px);
+        width: 100%;
+    }
+
+    .nav-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        width: 100%;
+    }
+
+    /* Logo styles */
+    .logo-link {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+    }
+
+    .logo-img {
+        width: 90px;
+        max-height: 90px;
+        object-fit: contain;
+    }
+
+    .logo-text-container {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .logo-text {
+        font-size: 1.5rem;
+        font-weight: bold;
+        color: #f4e4bc;
+    }
+
+    .logo-subtitle {
+        font-size: 0.9rem;
+        color: #d4af37;
+    }
+
+    /* Back link styles */
+    .back-link {
+        display: inline-block;
+        color: #f4e4bc;
+        text-decoration: none;
+        font-weight: 500;
+        padding: 0.5rem 1rem;
+        border-radius: 0.5rem;
+        transition: all 0.3s ease;
+        border: 1px solid #8b4513;
+        background: rgba(139, 69, 19, 0.2);
+        white-space: nowrap;
+        margin-left: auto; 
+        order: -1; 
+    }
+
+    .back-link:hover {
+        color: #fff;
+        background: rgba(212, 175, 55, 0.3);
+        border-color: #d4af37;
+        transform: translateY(-2px);
+    }
+
+    .logo {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        color: #F4A460;
+        font-size: 1.8rem;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    }
+
+    .btn-inicio {
+        background: linear-gradient(45deg, #FF6B35, #F7931E);
+        color: #f10909;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 25px;
+        font-size: 1rem;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        box-shadow: 0 4px 15px rgba(255, 107, 53, 0.4);
+    }
+
+    .btn-inicio:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 20px rgba(255, 107, 53, 0.6);
+    }
+
+    /* Main Content */
+    .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        padding: 2rem;
+    }
+
+    .intro {
+        background: rgba(255, 255, 255, 0.95);
+        padding: 2.5rem;
+        border-radius: 20px;
+        margin-bottom: 3rem;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        border: 3px solid #D2691E;
+    }
+
+    .intro h1 {
+        color: #8B4513;
+        font-size: 2.5rem;
+        text-align: center;
+        margin-bottom: 1.5rem;
+        text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    }
+
+    .intro p {
+        font-size: 1.1rem;
+        line-height: 1.8;
+        text-align: justify;
+        color: #2F1B14;
+    }
+
+    /* Restaurant Grid */
+    .restaurants-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+        margin-top: 2rem;
+    }
+
+    .restaurant-card {
+        background: rgba(255, 255, 255, 0.95);
+        border-radius: 15px;
+        padding: 1.5rem;
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        border: 2px solid #D2691E;
+        transition: all 0.3s ease;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .restaurant-card::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 4px;
+        background: linear-gradient(90deg, #FF6B35, #F7931E, #D2691E);
+    }
+
+    .restaurant-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 12px 35px rgba(0, 0, 0, 0.3);
+    }
+
+    .restaurant-image {
+        width: 100%;
+        height: 200px;
+        border-radius: 10px;
+        object-fit: cover;
+        margin-bottom: 1rem;
+        border: 2px solid #D2691E;
+    }
+
+    .restaurant-name {
+        color: #8B4513;
+        font-size: 1.4rem;
+        font-weight: bold;
+        margin-bottom: 0.5rem;
+        text-align: center;
+    }
+
+    .restaurant-info {
+        margin-bottom: 0.8rem;
+    }
+
+    .restaurant-info strong {
+        color: #D2691E;
+        display: inline-block;
+        width: 90px;
+    }
+
+    .restaurant-description {
+        font-style: italic;
+        color: #555;
+        margin: 1rem 0;
+        line-height: 1.6;
+    }
+
+    .btn-visitar {
+        background: linear-gradient(45deg, #8B4513, #D2691E);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        font-size: 0.9rem;
+        font-weight: bold;
+        cursor: pointer;
+        width: 100%;
+        transition: all 0.3s ease;
+        margin-top: 1rem;
+    }
+
+    .btn-visitar:hover {
+        background: linear-gradient(45deg, #A0522D, #FF6B35);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 15px rgba(139, 69, 19, 0.4);
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .restaurants-grid {
+            grid-template-columns: 1fr;
+        }
+        
+        .header {
+            padding: 1rem;
+        }
+        
+        .header-content {
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .back-link {
+            margin-top: 0.5rem;
+        }
+        
+        .intro h1 {
+            font-size: 2rem;
+        }
+        
+        .container {
+            padding: 1rem;
+        }
+    }
+
+    /* Decorative elements */
+    .container::before {
+        content: "🌶️ 🥘 🍖 🌽";
+        position: absolute;
+        top: 120px;
+        right: 20px;
+        font-size: 2rem;
+        opacity: 0.3;
+        z-index: -1;
+    }
+</style>
+</head>
+<body>
+    <header class="header">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+                
+                <div class="flex items-center"> 
+                    <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                        ← Volver al Inicio
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container">
+        <section class="intro">
+            <h1>Gastronomía Hondureña de Excelencia</h1>
+            <p>
+                La gastronomía hondureña es un tesoro culinario que combina tradiciones indígenas, españolas y africanas, 
+                creando sabores únicos que han conquistado paladares tanto locales como internacionales. Estos ocho restaurantes 
+                representan lo mejor de nuestra cocina nacional, desde las montañas de Copán hasta las costas del Caribe. 
+                Cada establecimiento ha sido seleccionado por su compromiso con la calidad, la autenticidad de sus platillos 
+                y su contribución al patrimonio gastronómico de Honduras. Aquí encontrarás desde la tradicional baleada hasta 
+                sofisticadas interpretaciones de nuestros platos ancestrales, todos preparados con ingredientes frescos y 
+                técnicas que han pasado de generación en generación.
+            </p>
+        </section>
+
+        <div class="restaurants-grid">
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/birichichi.png' %}" alt="El Birichichi" class="restaurant-image">
+                <h3 class="restaurant-name">El Birichichi</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Comida tradicional hondureña</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Tegucigalpa
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1985
+                </div>
+                <p class="restaurant-description">
+                    Famoso por sus auténticas baleadas y platos típicos preparados con recetas familiares. 
+                    Un lugar donde la tradición culinaria hondureña se mantiene viva.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.facebook.com/p/Baleadas-Birichiche-100057355273683/?locale=es_LA', '_blank')">
+                    Visitaré Restaurante
+                </button>
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/hacienda.png' %}" alt="Hacienda San Lucas" class="restaurant-image">
+                <h3 class="restaurant-name">Hacienda San Lucas</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Cocina gourmet con ingredientes locales</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Copán Ruinas
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1995
+                </div>
+                <p class="restaurant-description">
+                    Ubicado en una hacienda histórica, ofrece una experiencia gastronómica única combinando 
+                    técnicas modernas con ingredientes ancestrales mayas.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://haciendasanlucas.com/site/', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/elpatio.png' %}" alt="El Patio" class="restaurant-image">
+                <h3 class="restaurant-name">El Patio</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Cocina internacional y hondureña</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Tegucigalpa
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1992
+                </div>
+                <p class="restaurant-description">
+                    Reconocido por su ambiente acogedor y su fusión perfecta entre sabores internacionales 
+                    y la esencia de la cocina hondureña.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.facebook.com/restelpatiohn/?locale=es_LA', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/lacumbre.png' %}" alt="La Cumbre" class="restaurant-image">
+                <h3 class="restaurant-name">La Cumbre</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Alta cocina con vista panorámica</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Tegucigalpa
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1988
+                </div>
+                <p class="restaurant-description">
+                    Situado en las alturas de la capital, combina exquisita gastronomía con vistas 
+                    espectaculares de la ciudad y montañas circundantes.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.lacumbrehn.com/', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/udos.png' %}" alt="Don Udo's" class="restaurant-image">
+                <h3 class="restaurant-name">Restaurante Don Udo's</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Mariscos y cocina caribeña</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Roatán
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1990
+                </div>
+                <p class="restaurant-description">
+                    El paraíso de los mariscos en el Caribe hondureño, famoso por su pescado fresco 
+                    y la auténtica sazón garífuna que caracteriza la región.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.hoteldonudoscopan.com/', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/welchez.png' %}" alt="Café Welchez" class="restaurant-image">
+
+                <h3 class="restaurant-name">Café Welchez</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Café gourmet y repostería</span>
+
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Santa Rosa de Copán
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1998
+                </div>
+                <p class="restaurant-description">
+                    Celebra la tradición cafetera hondureña con los mejores granos de la región, 
+                    acompañados de deliciosa repostería artesanal.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.facebook.com/Cafe.Welchez/', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/fogon.png' %}" alt="El Fogón" class="restaurant-image">
+
+                <h3 class="restaurant-name">Restaurante El Fogón</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong>  <span style="padding-left:20px;">Carnes a la parrilla y platos típicos</span>
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> San Pedro Sula
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1987
+                </div>
+                <p class="restaurant-description">
+                    Maestros en el arte de la parrilla, ofrecen las mejores carnes y platos típicos 
+                    cocinados al estilo tradicional hondureño.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://www.facebook.com/elfogonhn/?locale=es_LA', '_blank')">
+                    Visitaré Restaurante
+                </button>
+            </div>
+
+            <div class="restaurant-card">
+                <img src="{% static 'imagenes/haydee.png' %}" alt="Casa de Doña Haydee" class="restaurant-image">
+
+                <h3 class="restaurant-name">La Casa de Doña Haydee</h3>
+                <div class="restaurant-info">
+                    <strong>Especialidad:</strong> <span style="padding-left:20px;">Comida casera hondureña</span>
+                </div>
+                <div class="restaurant-info">
+                    <strong>Ubicación:</strong> Tegucigalpa
+                </div>
+                <div class="restaurant-info">
+                    <strong>Fundado:</strong> 1993
+                </div>
+                <p class="restaurant-description">
+                    Un hogar gastronómico donde cada plato se prepara con el amor y la tradición 
+                    de la cocina familiar hondureña de antaño.
+                </p>
+                <button class="btn-visitar" onclick="window.open('https://lacocina.com.ni/', '_blank')">
+                    Visitaré Restaurante
+                </button>
+
+            </div>
+        </div>
+    </div>
+</body>
+</html>

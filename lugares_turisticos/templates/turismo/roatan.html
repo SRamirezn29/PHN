@@ -1,0 +1,191 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roatán - Lugares Turísticos - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/styles.css' %}">
+    <link rel="stylesheet" href="{% static 'css/lugares-turisticos.css' %}">
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+            <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+            </a>
+            <div class="category-nav flex items-center gap-4">
+                <h3 class="category-title" style="margin-right: 2rem;">Lugares Turísticos</h3>
+                <div class="tab-buttons flex gap-2">
+                    <a href="{% url 'lugares_turisticos:roatan' %}" class="tab-button active">Roatán</a>
+                    <a href="{% url 'lugares_turisticos:copan' %}" class="tab-button">Copán</a>
+                    <a href="{% url 'lugares_turisticos:yojoa' %}" class="tab-button">Lago Yojoa</a>
+                    <a href="{% url 'lugares_turisticos:pbonito' %}" class="tab-button">Pico Bonito</a>
+                    <a href="{% url 'lugares_turisticos:utila' %}" class="tab-button">Utila</a>
+                    <a href="{% url 'lugares_turisticos:ccochinos' %}" class="tab-button">Cayos Cochinos</a>
+                    <a href="{% url 'lugares_turisticos:ceiba' %}" class="tab-button">La Ceiba</a>
+                    <a href="{% url 'lugares_turisticos:tela' %}" class="tab-button">Tela</a>
+                </div>
+            </div>
+            <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                ← Volver al Inicio
+            </a>
+        </nav>
+    </header>
+
+    <main class="main-content"> 
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/roatanl.jpg' %}" alt="Roatán - Paraíso Caribeño" class="hero-image">
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Roatán - Paraíso Caribeño</h1>
+                <p class="hero-subtitle">La joya de las Islas de la Bahía</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            Roatán es la isla más grande del archipiélago de las Islas de la Bahía y uno de los destinos turísticos más populares de Honduras. Con sus aguas cristalinas color turquesa, arrecifes de coral prístinos y playas de arena blanca, Roatán ofrece una experiencia caribeña incomparable.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item blue">
+                                <span>🏊‍♂️ Buceo de clase mundial en el segundo arrecife de coral más grande del mundo</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🏖️ Playas paradisíacas como West Bay y Sandy Bay</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🐠 Más de 65 especies de coral y 500 especies de peces</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🚢 Cruceros internacionales llegan regularmente</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🏨 Resorts de lujo y opciones para todos los presupuestos</span>
+                            </div>
+                            <div class="detail-item blue">
+                                <span>🌴 Clima tropical perfecto todo el año</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería de Imágenes</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/r1.jpg' %}" alt="Roatán 1" class="gallery-image">
+                            <img src="{% static 'imagenes/r2.jpg' %}" alt="Roatán 2" class="gallery-image">
+                            <img src="{% static 'imagenes/r3.jpg' %}" alt="Roatán 3" class="gallery-image">
+                            <img src="{% static 'imagenes/r4.jpg' %}" alt="Roatán 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Video -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Video</h2>
+                        <div class="video-placeholder">
+                             <iframe 
+                            src="https://www.youtube.com/embed/GAYHRZpiYI0" 
+                            title="Roatán - Paraíso Caribeño"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                            allowfullscreen
+                            style="width:100%; height:100%; border-radius:0.5rem;"
+                             ></iframe>
+                    </div>
+                </div>
+            </div>  <!-- Cierra main-column -->
+
+            <!-- Sidebar -->
+            <aside class="sidebar">
+                <!-- Sección de Ubicación -->
+                <div class="sidebar-block location">
+                    <h3 class="sidebar-title">📍 Ubicación</h3>
+                    <div class="info-list">
+                        <div class="info-item">
+                            <span class="info-label">Coordenadas:</span>
+                            <p class="info-value">16.3598° N, 86.5906° W</p>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Región:</span>
+                            <p class="info-value">Islas de la Bahía, Honduras</p>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Acceso:</span>
+                            <p class="info-value">Vuelo directo desde Tegucigalpa, San Pedro Sula o vuelos internacionales</p>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-label">Distancia:</span>
+                            <p class="info-value">65 km de la costa norte de Honduras</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sección de Actividades -->
+                <div class="sidebar-block activities">
+                    <h3 class="sidebar-title">🎯 Actividades</h3>
+                    <ul class="activities-list">
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Buceo y snorkel</span>
+                        </li>
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Pesca deportiva</span>
+                        </li>
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Kayak y paddleboard</span>
+                        </li>
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Tours en catamarán</span>
+                        </li>
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Zip-lining</span>
+                        </li>
+                        <li class="activity-item">
+                            <span class="activity-dot"></span>
+                            <span>Visita a reservas naturales</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Sección de Datos Curiosos -->
+                <div class="sidebar-block curiosities">
+                    <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                    <div class="curiosities-list">
+                        <div class="curiosity-item">
+                            <p>Roatán forma parte de la Barrera de Coral Mesoamericana, la segunda más grande del mundo</p>
+                        </div>
+                        <div class="curiosity-item">
+                            <p>La isla tiene una rica historia pirata, siendo refugio de Henry Morgan</p>
+                        </div>
+                        <div class="curiosity-item">
+                            <p>El inglés es ampliamente hablado debido a la herencia británica</p>
+                        </div>
+                        <div class="curiosity-item">
+                            <p>Tiene la mayor concentración de centros de buceo en Centroamérica</p>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+        </div>  <!-- Cierra content-grid -->
+    </section>
+</main>
+</body>
+</html>

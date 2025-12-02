@@ -1,0 +1,190 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatro Nacional - Honduras Turismo</title>
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/tn1.png' %}" alt="Teatro Nacional" class="hero-bg-image">
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="../index.html">Inicio</a> > 
+                        <a href="index.html">Edificios</a> > 
+                        <span>Teatro Nacional</span>
+                    </div>
+                    <h1 class="hero-title">Teatro Nacional Manuel Bonilla</h1>
+                    <p class="hero-subtitle">Joya Arquitectónica de las Artes</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>El Teatro Nacional Manuel Bonilla es el principal teatro de Honduras y una joya arquitectónica inaugurada en 1915. Diseñado por el arquitecto italiano Augusto Bressani, este elegante teatro de estilo neoclásico ha sido el escenario de las más importantes manifestaciones artísticas y culturales del país. Con capacidad para 650 personas, continúa siendo el corazón cultural de Honduras.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎭</span>
+                                    <span>Inaugurado en 1915, diseñado por Augusto Bressani</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Arquitectura neoclásica italiana</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">👥</span>
+                                    <span>Capacidad para 650 espectadores</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎨</span>
+                                    <span>Decoración interior con frescos originales</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🎵</span>
+                                    <span>Acústica excepcional para presentaciones</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏆</span>
+                                    <span>Declarado Monumento Nacional</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/tn2.png' %}" alt="Interior y escenario">
+                                <img src="{% static 'imagenes/tn3.png' %}" alt="Balcones">
+                                <img src="{% static 'imagenes/tn4.png' %}" alt="Fachada">
+                                <img src="{% static 'imagenes/tn5.png' %}" alt="Presentación">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.0723° N, 87.1921° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Centro Histórico de Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>A pocas cuadras del Palacio Nacional</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>Funciones según programación cultural</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Obras teatrales nacionales e internacionales</li>
+                                <li>Conciertos de música clásica</li>
+                                <li>Presentaciones de danza</li>
+                                <li>Festivales culturales</li>
+                                <li>Graduaciones universitarias</li>
+                                <li>Tours arquitectónicos</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Fue el primer teatro con iluminación eléctrica en Honduras</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Su telón principal fue pintado por artistas italianos</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Ha recibido a artistas internacionales famosos</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Tiene un sistema de ventilación natural único</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../lugares-turisticos.html">Lugares Turísticos</a></li>
+                        <li><a href="../museos.html">Museos</a></li>
+                        <li><a href="../historia.html">Historia</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

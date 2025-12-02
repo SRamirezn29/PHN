@@ -1,0 +1,193 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casa Presidencial - Honduras Turismo</title>
+
+    <link rel="stylesheet" href="{% static 'css/edificios.css' %}">
+</head>
+
+
+<body>
+        <header class="page-header-nav">
+            <nav class="max-w-7xl mx-auto px-4 py-4 flex items-center justify-between">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:120px; max-height:110px;">
+                </a>
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </nav>
+        </header>
+
+    <main>
+        <section class="hero-detail">
+            <div class="hero-background">
+                <div class="hero-overlay"></div>
+                <img src="{% static 'imagenes/hp1.png' %}" alt="Casa Presidencial" class="hero-bg-image">
+
+            </div>
+            <div class="hero-content">
+                <div class="container">
+                    <div class="breadcrumb">
+                        <a href="../index.html">Inicio</a> > 
+                        <a href="index.html">Edificios</a> > 
+                        <span>Casa Presidencial</span>
+                    </div>
+                    <h1 class="hero-title">Casa Presidencial</h1>
+                    <p class="hero-subtitle">Residencia Oficial del Presidente</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="detail-content">
+            <div class="container">
+                <div class="content-grid">
+                    <div class="main-content">
+                        <div class="content-section">
+                            <h2>Historia y Descripción</h2>
+                            <p>La Casa Presidencial es la residencia oficial del Presidente de Honduras, ubicada en Tegucigalpa. Este elegante edificio de estilo colonial moderno sirve como residencia privada y centro de reuniones oficiales del mandatario, combinando funcionalidad gubernamental con arquitectura representativa del país.</p>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Características Arquitectónicas</h2>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏛️</span>
+                                    <span>Residencia oficial del Presidente</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏗️</span>
+                                    <span>Estilo colonial moderno</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🤝</span>
+                                    <span>Centro de reuniones oficiales</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🌳</span>
+                                    <span>Amplios jardines y áreas verdes</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🛡️</span>
+                                    <span>Sistema de seguridad avanzado</span>
+                                </div>
+                                <div class="feature-item">
+                                    <span class="feature-icon">🏢</span>
+                                    <span>Oficinas administrativas integradas</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="content-section">
+                            <h2>Galería Arquitectónica</h2>
+                            <div class="gallery-grid">
+                                <img src="{% static 'imagenes/hp2.png' %}" alt="Exterior de la Casa Presidencial">
+                                <img src="{% static 'imagenes/hp3.png' %}" alt="Jardines">
+                                <img src="{% static 'imagenes/hp4.png' %}" alt="Salón de recepciones">
+                                <img src="{% static 'imagenes/hp5.png' %}" alt="Detalles arquitectónicos">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="sidebar-content">
+                        <div class="info-card">
+                            <h3>📍 Información de Visita</h3>
+                            <div class="info-item">
+                                <strong>Coordenadas:</strong>
+                                <p>14.0723° N, 87.1921° W</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Región:</strong>
+                                <p>Tegucigalpa, Honduras</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Acceso:</strong>
+                                <p>Acceso restringido por seguridad</p>
+                            </div>
+                            <div class="info-item">
+                                <strong>Horarios:</strong>
+                                <p>No abierto al público general</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>🎯 Actividades y Eventos</h3>
+                            <ul class="activities-list">
+                                <li>Reuniones oficiales</li>
+                                <li>Ceremonias de Estado</li>
+                                <li>Recepciones diplomáticas</li>
+                                <li>Consejos de ministros</li>
+                                <li>Eventos protocolarios</li>
+                                <li>Audiencias presidenciales</li>
+                            </ul>
+                        </div>
+
+                        <div class="info-card">
+                            <h3>💡 Datos Curiosos</h3>
+                            <div class="curiosities-list">
+                                <div class="curiosity-item">
+                                    <p>Cuenta con un búnker de seguridad subterráneo</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Sus jardines albergan especies nativas de Honduras</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Tiene un helipuerto para emergencias</p>
+                                </div>
+                                <div class="curiosity-item">
+                                    <p>Fue renovada completamente en los años 90</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="navigation-card">
+                            <h3>Otros Edificios</h3>
+                            <div class="nav-links">
+                                <a href="{% url 'edificios:pnacional' %}" class="nav-link-item">Palacio Nacional</a>
+                                <a href="{% url 'edificios:catedralt' %}" class="nav-link-item">Catedral de Tegucigalpa</a>
+                                <a href="{% url 'edificios:tnacional' %}" class="nav-link-item">Teatro Nacional</a>
+                                <a href="{% url 'edificios:suyapa' %}" class="nav-link-item">Basílica de Suyapa</a>
+                                <a href="{% url 'edificios:santbarbara' %}" class="nav-link-item">Fortaleza Santa Barbara</a>
+                                <a href="{% url 'edificios:casapresidencial' %}" class="nav-link-item">Casa Presidencial</a>
+                                <a href="{% url 'edificios:merced' %}" class="nav-link-item">Iglesia La Merced</a>
+                                <a href="{% url 'edificios:pmunicipal' %}" class="nav-link-item">Palacio Municipal</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <span class="logo-icon">🏔️</span>
+                        <span>Honduras Turismo</span>
+                    </div>
+                    <p>Descubre la arquitectura e historia de Honduras</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Enlaces</h4>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="../lugares-turisticos.html">Lugares Turísticos</a></li>
+                        <li><a href="../museos.html">Museos</a></li>
+                        <li><a href="../historia.html">Historia</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Honduras Turismo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

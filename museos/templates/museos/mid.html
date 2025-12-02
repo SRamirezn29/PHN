@@ -1,0 +1,207 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Museo para la Identidad Nacional - Museos - Honduras Turismo</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="{% static 'css/museos.css' %}">  
+</head>
+<body>
+    <header class="page-header-nav">
+        <nav class="max-w-7xl mx-auto px-4 py-4">
+            <div class="flex justify-between items-center mb-4">
+                <a href="{% url 'pagina_inicial:index' %}" class="logo-link">
+                    <img src="{% static 'imagenes/logo.jpeg' %}" alt="Logo Honduras" class="logo-img" style="width:90px; max-height:90px;">
+                    <div class="logo-text-container">
+                        <span class="logo-text">Honduras</span>
+                        <span class="logo-subtitle">Turismo</span>
+                    </div>
+                </a>
+
+                <a href="{% url 'pagina_inicial:index' %}" class="back-link">
+                    ← Volver al Inicio
+                </a>
+            </div>
+
+            <!-- Museums Navigation -->
+            <div class="category-nav">
+                <h3 class="category-title">Museos de Honduras</h3>
+                <div class="tab-buttons">
+                    <a href="{% url 'museos:mariposa' %}" class="tab-button">Museo de las Mariposas</a>
+                    <a href="{% url 'museos:mid' %}" class="tab-button active">Museo de Identidad</a>
+                    <a href="{% url 'museos:antropologia' %}" class="tab-button">Museo de Antropología</a>
+                    <a href="{% url 'museos:militar' %}" class="tab-button">Museo Militar</a>
+                    <a href="{% url 'museos:mcopan' %}" class="tab-button">Museo de Copán</a>
+                    <a href="{% url 'museos:mgarifuna' %}" class="tab-button">Museo Garífuna</a>
+                    <a href="{% url 'museos:arte' %}" class="tab-button">Museo de Arte</a>
+                    <a href="{% url 'museos:hnatural' %}" class="tab-button">Museo de Historia Natural</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="main-content">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <img src="{% static 'imagenes/mi1.png' %}" alt="Museo para la Identidad Nacional" class="hero-image">
+
+            <div class="hero-overlay"></div>
+            <div class="hero-text">
+                <h1 class="hero-title">Museo para la Identidad Nacional</h1>
+                <p class="hero-subtitle">Preservando la historia y cultura hondureña</p>
+            </div>
+        </section>
+
+        <!-- Content -->
+        <section class="content-section">
+            <div class="content-grid">
+                <!-- Main Content -->
+                <div class="main-column">
+                    <!-- Description -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Descripción</h2>
+                        <p class="description-text">
+                            El Museo para la Identidad Nacional (MIN) es uno de los museos más importantes de Honduras, ubicado en el centro histórico de Tegucigalpa. Inaugurado en 2006, este museo se dedica a preservar y difundir la rica historia, cultura y tradiciones del pueblo hondureño. Sus exhibiciones interactivas y multimedia ofrecen un viaje fascinante a través del tiempo, desde las civilizaciones precolombinas hasta la Honduras moderna.
+                        </p>
+                    </div>
+
+                    <!-- Details -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Características Principales</h2>
+                        <div class="details-grid">
+                            <div class="detail-item purple">
+                                <span>🏛️ Edificio histórico restaurado del siglo XIX</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎭 Exhibiciones interactivas y multimedia</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>📚 Biblioteca especializada en historia hondureña</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎨 Salas de exposiciones temporales</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🏺 Colección de arte precolombino</span>
+                            </div>
+                            <div class="detail-item purple">
+                                <span>🎪 Teatro virtual con proyecciones 3D</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Gallery -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería del Museo</h2>
+                        <div class="gallery-grid">
+                            <img src="{% static 'imagenes/mi2.png' %}" alt="MIN 1" class="gallery-image">
+                            <img src="{% static 'imagenes/mi3.png' %}" alt="MIN 2" class="gallery-image">
+                            <img src="{% static 'imagenes/mi4.png' %}" alt="MIN 3" class="gallery-image">
+                            <img src="{% static 'imagenes/mi5.png' %}" alt="MIN 4" class="gallery-image">
+                        </div>
+                    </div>
+
+                    <!-- Galería Interactiva -->
+                    <div class="content-block">
+                        <h2 class="section-heading">Galería Interactiva</h2>
+                        <div class="interactive-gallery">
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mi6.png' %}" alt="Fachada del MIN">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mi7.png' %}" alt="Exhibiciones Interactivas">
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mi8.png' %}" alt="Teatro Virtual 3D">
+
+                            </div>
+                            <div class="gallery-item">
+                                <img src="{% static 'imagenes/mi9.png' %}" alt="Colección Precolombina">
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <div class="sidebar-column">
+                    <!-- Location Info -->
+                    <div class="sidebar-block location">
+                        <h3 class="sidebar-title">📍 Información de Ubicación</h3>
+                        <div class="info-list">
+                            <div class="info-item">
+                                <span class="info-label">Dirección:</span>
+                                <p class="info-value">Calle El Telégrafo, Tegucigalpa</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Horarios:</span>
+                                <p class="info-value">Mar-Dom: 9:00 AM - 5:00 PM</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Entrada:</span>
+                                <p class="info-value">L. 60 adultos, L. 30 niños</p>
+                            </div>
+                            <div class="info-item">
+                                <span class="info-label">Teléfono:</span>
+                                <p class="info-value">+504 2238-7412</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Activities -->
+                    <div class="sidebar-block activities">
+                        <h3 class="sidebar-title">🎯 Actividades Disponibles</h3>
+                        <ul class="activities-list">
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Recorridos guiados</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Teatro virtual 3D</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Talleres educativos</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Exposiciones temporales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Conferencias culturales</span>
+                            </li>
+                            <li class="activity-item">
+                                <span class="activity-dot"></span>
+                                <span>Biblioteca de consulta</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Curiosities -->
+                    <div class="sidebar-block curiosities">
+                        <h3 class="sidebar-title">💡 Datos Curiosos</h3>
+                        <div class="curiosities-list">
+                            <div class="curiosity-item">
+                                <p>El edificio fue la antigua sede del Ministerio de Hacienda</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Cuenta con tecnología de realidad virtual única en Centroamérica</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Su teatro virtual puede transportarte a Copán en el siglo VIII</p>
+                            </div>
+                            <div class="curiosity-item">
+                                <p>Alberga más de 5,000 piezas arqueológicas</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
